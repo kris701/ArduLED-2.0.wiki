@@ -4,7 +4,7 @@
 
 # Dev Build Versions
 
-### (DEV BUILD 0.1) Ambilight Is Back!
+### (DEV)V0.1 Ambilight Is Back!
 
  - **Returned Feature:** Ambilight is now back from ArduLED 1.0!
 
